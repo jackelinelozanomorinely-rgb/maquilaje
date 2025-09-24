@@ -1,0 +1,208 @@
+*{
+    margin: 0; /*limpiar el margin*/
+    padding: 0;
+    box-sizing: border-box;
+}
+/* Colores y estilos generales */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7e9ec; /* Rosa pastel suave para el fondo */
+    color: #4b4b4b; /* Color de texto oscuro para que sea legible */
+    margin: 0;
+    padding: 0;
+}
+
+/* Estilos del encabezado y la navegación */
+.header {
+    width: 100%;
+    text-align: center; /* Centra todo el contenido del header */
+    padding: 20px 0;
+}
+
+.logo-container {
+    width: 100%;
+    text-align: center; /* Centra el logo */
+    margin-bottom: 20px;
+}
+
+.logo {
+    max-width: 250px;
+    height: auto;
+}
+
+.navbar {
+    width: 100%;
+    background-color: #fce7ef; /* Un rosa pastel un poco más fuerte */
+    padding: 15px 0;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Sombra sutil para el nav */
+}
+
+.nav-links {
+    list-style: none; /* Elimina los puntos de la lista */
+    padding: 0;
+    margin: 0;
+    display: flex; /* Muestra los enlaces en fila */
+    justify-content: center; /* Centra los enlaces */
+    gap: 40px; /* Espacio entre los enlaces */
+}
+
+.nav-links li a {
+    text-decoration: none; /* Quita el subrayado de los enlaces */
+    color: #8c546b; /* Color rosa oscuro para los textos */
+    font-weight: bold;
+    font-size: 1.1em;
+    padding: 10px 20px;
+    border-radius: 20px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.nav-links li a:hover {
+    background-color: #f3c7d6; /* Color de fondo al pasar el mouse */
+    color: #fff;
+}
+
+/* Estilos de las secciones principales */
+.main-content {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+/* Estilo del GIF */
+.gif img {
+    width: 100%; /* El GIF se expande de esquina a esquina */
+    height: auto;
+    display: block;
+    border-radius: 10px; /* Borde redondeado para un mejor diseño */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Estilo de la sección de historia e imágenes */
+.content-table {
+    width: 100%;
+    border-collapse: collapse; /* Elimina el espacio entre las celdas */
+}
+
+.content-table td {
+    vertical-align: top;
+    padding: 20px;
+}
+
+.story-cell {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.story-cell h2 {
+    color: #c9859f;
+}
+
+.image-cell img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Estilo de la sección de productos */
+.produto .content-table {
+    width: 100%;
+    border-spacing: 20px; /* Espacio entre las celdas para los productos */
+}
+
+.produto h2 {
+    color: #c9859f;
+    text-align: center;
+}
+
+.story-base,
+.story-pesta,
+.story-labial {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.produto img {
+    width: 100%;
+    height: auto;
+    max-width: 300px;
+    border-radius: 10px;
+    display: block;
+    margin: 0 auto 10px;
+}
+
+/* Estilo del pie de página (footer) */
+footer {
+    width: 100%;
+    background-color: #8c546b; /* Un rosa oscuro para el footer */
+    color: #fff;
+    padding: 40px 20px;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap; /* Permite que los elementos se organicen en varias líneas en pantallas pequeñas */
+    justify-content: space-around;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-section {
+    flex-basis: 200px; /* Tamaño base para las secciones del footer */
+}
+
+.footer-section h3 {
+    margin-bottom: 15px;
+    font-size: 1.2em;
+    color: #f3c7d6; /* Título del footer en rosa claro */
+}
+
+.footer-section p,
+.footer-section ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.footer-section ul li a {
+    color: #fce7ef;
+    text-decoration: none;
+    line-height: 1.8;
+}
+
+.footer-section ul li a:hover {
+    text-decoration: underline;
+}
+
+.footer-section form input {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.footer-section form button {
+    background-color: #f3c7d6;
+    color: #8c546b;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    margin-top: 30px;
+}
